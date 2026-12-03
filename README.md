@@ -81,6 +81,7 @@ Please [open an issue](https://github.com/TheFunHero/SRGZ-PC/issues) and include
 ## Credits
 
 - The Xbox button icons are by [VictorPines](https://commons.wikimedia.org/wiki/User:VictorPines), from Wikimedia Commons, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See `port\CREDITS.txt`.
+- Parts of the port were developed with help from [Claude](https://claude.ai) (Anthropic).
 - Sonic Riders: Regravitified belongs to its own creators. The port only runs it from your own patched copy.
 
 ## Legal
