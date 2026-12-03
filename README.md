@@ -86,3 +86,5 @@ Please [open an issue](https://github.com/TheFunHero/SRGZ-PC/issues) and include
 ## Legal
 
 Sonic Riders: Zero Gravity is © SEGA. This is an unofficial fan project, and it isn't affiliated with or endorsed by SEGA, Nintendo, Sony or Microsoft. No game files are included. Please only use a copy of the game you own.
+
+Co-Authored-By: Claude <noreply@anthropic.com>
